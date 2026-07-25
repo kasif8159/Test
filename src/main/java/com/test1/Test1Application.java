@@ -8,6 +8,7 @@ public class Test1Application {
 
 	public static void main(String[] args) {
 		int x=100;
+		int y=10;
 		SpringApplication.run(Test1Application.class, args);
 	}
 
